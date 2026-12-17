@@ -22,16 +22,17 @@ A multi-tenant personalized learning platform combining formal $(\varepsilon, \d
 - **On-Device Edge-DKT (PyTorch → INT8 ONNX):** Compact 1-layer Causal Self-Attention model (42k params) achieving **2.74× INT8 compression (63.4 KB)**, **0.149 ms p50 CPU latency** (4.54× faster than PyTorch), and lossless **0.7776 ROC-AUC** with zero PyTorch at runtime.
 - **Hardened Adaptive Engine (`tinsel_edu`):** Bayesian mastery estimation, prerequisite-DAG recommendations, unit-tolerant NERDC Maths grading, SQLite WAL + `BEGIN IMMEDIATE` atomicity, Clerk RS256 auth, and React/TS SPA (**800+ Pytest & 57 Vitest tests**).
 
-#### 3. [RunGuard AI](https://github.com/ayomideibigbemi00-tech/runguard-ai) — *Time-Series ML & Backtesting Engine*
-A full-stack forecasting and backtesting web app featuring a neural network implemented from scratch.
-- **ML From Scratch:** Pure-NumPy 2-layer ReLU MLP with He initialization, manual backpropagation, mini-batch Adam, L2 regularization, gradient clipping, and early stopping.
-- **Evaluation Rigor:** Horizon-purged chronological train/val/test splits, train-only scalers, validation-only baseline selection, and `.npz` artifact caching (**37 passing tests**).
+#### 3. [RunGuard AI](https://github.com/ayomideibigbemi00-tech/runguard-ai) — *Edge AIOps & Time-Series Forecasting Workbench*
+A local-first time-series forecasting and anomaly detection engine built on a pluggable `DataSource` architecture.
+- **Pure-NumPy ML & Leakage-Free Engine:** Hand-coded 2-layer ReLU MLP (He init, manual backprop, mini-batch Adam, L2, gradient clipping, early stopping) with horizon-purged chronological splits, validation-only selection, gap handling, and safe `.npz` caching.
+- **RunGuard Ops (Edge AIOps):** Local `psutil` + `nvidia-smi` telemetry forecasting CPU, RAM, GPU VRAM/temp, and disk I/O 1h–24h ahead with 95% confidence bands and a `/api/ops/summary` tool endpoint for Tinsel Connect.
+- **4-Model CSV Workbench (`/workbench`):** Upload any business CSV to benchmark Naive, Seasonal Naive, NumPy MLP, and LightGBM (with pure-NumPy Ridge fallback) with Chart.js plots and downloadable forecast CSVs (**51 passing tests**, 0 `ruff` errors).
 
 ---
 
 ### Core Stack
 
-- **AI / ML:** Python, PyTorch, NumPy, ONNX Runtime (INT8), Ollama, `faster-whisper`, Hybrid RAG (RRF), Agent Evals, Federated Learning, Differential Privacy (zCDP), Time-Series Backtesting
+- **AI / ML:** Python, PyTorch, NumPy, LightGBM, ONNX Runtime (INT8), Ollama, `faster-whisper`, Hybrid RAG (RRF), Agent Evals, Federated Learning, Differential Privacy (zCDP), Time-Series Backtesting
 - **Backend & Systems:** FastAPI, SQLite (WAL / FTS5), WebSockets, Docker Compose, Cloudflare Workers (TypeScript), Tailscale, Windows Automation
 - **Frontend & Quality:** React, TypeScript, Vite, PWAs (Service Workers / Web Push), Pytest, Vitest, Ruff, GitHub Actions
 
