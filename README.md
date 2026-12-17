@@ -1,8 +1,10 @@
-# I'm Ayomide Caleb Ibigbemi 
+# Hi, I'm Ayomide Caleb Ibigbemi 👋
 
 **AI/ML & Systems Builder** focused on **Local-First Edge AI**, **Privacy-Preserving ML (Federated Learning)**, and **Autonomous Agent Systems**.
 
-I build end-to-end ML systems that run reliably under real-world hardware and privacy constraints—from local LLM/voice agents to cross-silo federated learning and hand-coded neural networks.
+🌐 **Portfolio:** [ayomideibigbemi00-tech.github.io](https://ayomideibigbemi00-tech.github.io) · 📫 **Email:** [ayomideibigbemi00@gmail.com](mailto:ayomideibigbemi00@gmail.com)
+
+I build end-to-end ML systems that run reliably under real-world hardware and privacy constraints—from 4 GB VRAM local LLM/voice agents to cross-silo federated learning and hand-coded neural networks.
 
 ---
 
@@ -38,5 +40,3 @@ A full-stack forecasting and backtesting web app featuring a neural network impl
 ### Open To
 - **AI/ML Engineering & Backend Internships**
 - **Freelance Projects:** Local AI agents, FastAPI backends, automation pipelines, and custom ML/forecasting tools
-
-📫 **Contact:** [ayomideibigbemi00@gmail.com](mailto:ayomideibigbemi00@gmail.com)
