@@ -1,4 +1,4 @@
-# Hi, I'm Ayomide Caleb Ibigbemi 👋
+# I'm Ayomide Caleb Ibigbemi 
 
 **AI/ML & Systems Builder** focused on **Local-First Edge AI**, **Privacy-Preserving ML (Federated Learning)**, and **Autonomous Agent Systems**.
 
