@@ -2,7 +2,7 @@
 
 **AI/ML & Systems Builder** focused on **Local-First Edge AI**, **Privacy-Preserving ML (Federated Learning)**, and **Autonomous Agent Systems**.
 
-I build end-to-end ML systems that run reliably under real-world hardware and privacy constraints—from 4 GB VRAM local LLM/voice agents to cross-silo federated learning and hand-coded neural networks.
+I build end-to-end ML systems that run reliably under real-world hardware and privacy constraints—from local LLM/voice agents to cross-silo federated learning and hand-coded neural networks.
 
 ---
 
